@@ -12,5 +12,6 @@ Os vídeos ficam aqui, em repositório público, para tocarem no app também no 
 | 5 · Constituição: art. 225 e águas | aula05-cf-225-aguas.mp4 |
 | 6 · Lei 6.938/1981, parte 1 | aula06-lei-6938-parte1.mp4 |
 | 7 · Lei 6.938/1981, parte 2 | aula07-lei-6938-parte2.mp4 |
+| 8 · LC 140/2011 | aula08-lc-140.mp4 |
 
 Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
