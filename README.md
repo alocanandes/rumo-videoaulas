@@ -19,5 +19,6 @@ Página com todas as aulas (abre no iPhone): https://alocanandes.github.io/rumo-
 | 11 · Mananciais (APRM) e PSA | aula11-aprm-psa.mp4 |
 | 12 · Lei 9.605 · parte 1 | aula12-lei-9605-parte1.mp4 |
 | 13 · Lei 9.605 · parte 2 | aula13-lei-9605-parte2.mp4 |
+| 14 · Lei 12.305 (resíduos) | aula14-lei-12305.mp4 |
 
 Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
