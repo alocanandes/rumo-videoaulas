@@ -23,5 +23,6 @@ Página com todas as aulas (abre no iPhone): https://alocanandes.github.io/rumo-
 | 15 · Padrões de lançamento | aula15-padroes-lancamento.mp4 |
 | 16 · Lei SP 13.577 (áreas contaminadas) | aula16-lei-sp-13577.mp4 |
 | 17 · PEMC (Lei SP 13.798) | aula17-pemc-13798.mp4 |
+| 18 · Lei 12.608 (Defesa Civil) | aula18-lei-12608.mp4 |
 
 Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
