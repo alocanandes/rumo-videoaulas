@@ -1,0 +1,14 @@
+# Videoaulas · Rumo à SP Águas
+
+Videoaulas das leis para o concurso SP-ÁGUAS 2026 (preparação independente, sem vínculo com a SP-ÁGUAS).
+Os vídeos ficam aqui, em repositório público, para tocarem no app também no iPhone.
+
+| Aula | Arquivo |
+|---|---|
+| 1 · Lei 9.433/1997, parte 1 | aula01-lei-9433-parte1.mp4 |
+| 2 · Lei 9.433/1997, parte 2 | aula02-lei-9433-parte2.mp4 |
+| 3 · Lei 9.433/1997, parte 3 | aula03-lei-9433-parte3.mp4 |
+| 4 · Lei SP 7.663/1991 | aula04-lei-7663.mp4 |
+| 5 · Constituição: art. 225 e águas | aula05-cf-225-aguas.mp4 |
+
+Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
