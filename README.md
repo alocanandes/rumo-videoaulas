@@ -17,5 +17,6 @@ Página com todas as aulas (abre no iPhone): https://alocanandes.github.io/rumo-
 | 9 · Lei SP 9.509 | aula09-lei-sp-9509.mp4 |
 | 10 · Código Florestal (APP) | aula10-codigo-florestal-app.mp4 |
 | 11 · Mananciais (APRM) e PSA | aula11-aprm-psa.mp4 |
+| 12 · Lei 9.605 · parte 1 | aula12-lei-9605-parte1.mp4 |
 
 Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
