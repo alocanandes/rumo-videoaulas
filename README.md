@@ -2,6 +2,7 @@
 
 Videoaulas das leis para o concurso SP-ÁGUAS 2026 (preparação independente, sem vínculo com a SP-ÁGUAS).
 Os vídeos ficam aqui, em repositório público, para tocarem no app também no iPhone.
+Página com todas as aulas (abre no iPhone): https://alocanandes.github.io/rumo-videoaulas/
 
 | Aula | Arquivo |
 |---|---|
