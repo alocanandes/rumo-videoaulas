@@ -10,5 +10,6 @@ Os vídeos ficam aqui, em repositório público, para tocarem no app também no 
 | 3 · Lei 9.433/1997, parte 3 | aula03-lei-9433-parte3.mp4 |
 | 4 · Lei SP 7.663/1991 | aula04-lei-7663.mp4 |
 | 5 · Constituição: art. 225 e águas | aula05-cf-225-aguas.mp4 |
+| 6 · Lei 6.938/1981, parte 1 | aula06-lei-6938-parte1.mp4 |
 
 Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
