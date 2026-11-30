@@ -1,0 +1,209 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:03.370
+Olá! Nesta aula vamos estudar SIG e cartografia,
+
+00:00:03.370 --> 00:00:06.436
+os itens 3 ponto 1 e 3 ponto 3 da sua ênfase.
+
+00:00:06.886 --> 00:00:07.921
+Um aviso honesto:
+
+00:00:07.921 --> 00:00:10.905
+esse tema não apareceu nas provas que analisamos.
+
+00:00:10.905 --> 00:00:16.081
+Está no edital, então vale garantir os conceitos básicos, que são poucos e objetivos.
+
+00:00:17.031 --> 00:00:22.389
+SIG é o sistema que captura, armazena, analisa e apresenta dados georreferenciados:
+
+00:00:22.389 --> 00:00:24.648
+poços, outorgas, rios, uso do solo.
+
+00:00:24.648 --> 00:00:26.908
+E esses dados vêm em 2 formatos.
+
+00:00:27.358 --> 00:00:30.939
+O vetorial representa o mundo com pontos, linhas e polígonos,
+
+00:00:30.939 --> 00:00:33.053
+cada um com uma tabela de atributos.
+
+00:00:33.053 --> 00:00:36.888
+Um poço é ponto, um rio é linha, o limite de uma bacia é polígono.
+
+00:00:36.888 --> 00:00:38.515
+É bom para limites precisos.
+
+00:00:38.965 --> 00:00:42.908
+O raster é uma grade de células, os pixels, cada uma com um valor.
+
+00:00:42.908 --> 00:00:47.746
+Imagem de satélite, modelo digital de elevação e mapa de uso do solo são rasters.
+
+00:00:47.746 --> 00:00:49.598
+É bom para fenômenos contínuos.
+
+00:00:49.598 --> 00:00:51.091
+Na prova: raster é pixel;
+
+00:00:51.091 --> 00:00:53.003
+vetor é ponto, linha e polígono.
+
+00:00:53.953 --> 00:00:57.793
+Agora, os sistemas de referência, o ponto mais cobrado do tema.
+
+00:00:58.243 --> 00:01:02.946
+O SIRGAS 2000 é o sistema geodésico de referência oficial do Brasil,
+
+00:01:02.946 --> 00:01:05.091
+pela Resolução do IBGE de 2005.
+
+00:01:05.541 --> 00:01:08.335
+O WGS 84 é o sistema do GPS.
+
+00:01:08.335 --> 00:01:11.727
+Para fins práticos, coincide com o SIRGAS 2000.
+
+00:01:12.177 --> 00:01:15.994
+O SAD 69 e o Córrego Alegre são sistemas antigos.
+
+00:01:15.994 --> 00:01:22.189
+Misturar um mapa antigo com dados em SIRGAS sem transformar desloca as feições em dezenas de metros,
+
+00:01:22.189 --> 00:01:25.596
+o que pode colocar um poço do lado errado de um limite.
+
+00:01:26.046 --> 00:01:30.314
+E o datum é justamente o que define o modelo da Terra e a sua posição.
+
+00:01:30.314 --> 00:01:34.643
+Trocar de datum exige transformação de coordenadas, não basta renomear.
+
+00:01:35.593 --> 00:01:37.513
+2 tipos de coordenadas.
+
+00:01:37.963 --> 00:01:41.025
+As geográficas são latitude e longitude, em graus.
+
+00:01:41.025 --> 00:01:46.267
+Valem para o globo inteiro, mas não servem diretamente para medir distâncias e áreas,
+
+00:01:46.267 --> 00:01:49.782
+porque um grau de longitude encolhe em direção aos polos.
+
+00:01:50.232 --> 00:01:54.524
+As projetadas, como a UTM, levam a superfície para um plano em metros,
+
+00:01:54.524 --> 00:01:56.548
+em fusos de 6 graus de longitude.
+
+00:01:56.548 --> 00:02:00.384
+O Estado de São Paulo fica nos fusos 22 e 23.
+
+00:02:00.384 --> 00:02:03.867
+São as melhores para medir distâncias e áreas, mas atenção:
+
+00:02:03.867 --> 00:02:06.936
+um dado que atravessa 2 fusos precisa de cuidado.
+
+00:02:07.886 --> 00:02:09.209
+E as aplicações.
+
+00:02:09.659 --> 00:02:13.663
+Para delimitar uma bacia, o SIG parte do modelo digital de elevação,
+
+00:02:13.663 --> 00:02:17.668
+calcula a direção de fluxo de cada célula, depois o fluxo acumulado,
+
+00:02:17.668 --> 00:02:20.789
+e delimita a área que drena até o exutório escolhido.
+
+00:02:20.789 --> 00:02:25.509
+É assim que se acha a área de drenagem de um ponto de captação pedido na outorga.
+
+00:02:25.959 --> 00:02:28.703
+E o banco de dados geoespacial corporativo,
+
+00:02:28.703 --> 00:02:31.638
+como PostgreSQL com PostGIS ou um geodatabase,
+
+00:02:31.638 --> 00:02:35.658
+guarda as camadas num servidor central, com controle de acesso,
+
+00:02:35.658 --> 00:02:40.125
+histórico e metadados, e permite que várias equipes usem a mesma base.
+
+00:02:40.575 --> 00:02:43.043
+Ele permite consultas espaciais em SQL.
+
+00:02:43.043 --> 00:02:48.105
+Por exemplo: todas as outorgas a menos de um quilômetro de uma área contaminada.
+
+00:02:49.055 --> 00:02:50.122
+Hora de praticar.
+
+00:02:50.122 --> 00:02:56.056
+Um analista sobrepõe poços coletados por GPS a um mapa antigo de limites de manancial,
+
+00:02:56.056 --> 00:02:59.851
+em SAD 69, e nota um deslocamento de dezenas de metros.
+
+00:02:59.851 --> 00:03:02.047
+Qual a causa provável e a correção?
+
+00:03:02.497 --> 00:03:05.185
+Pause o vídeo, ou pense por alguns segundos.
+
+00:03:10.635 --> 00:03:11.700
+Resposta: letra B.
+
+00:03:11.700 --> 00:03:12.943
+É diferença de datum:
+
+00:03:12.943 --> 00:03:18.800
+o GPS usa WGS 84, praticamente igual ao SIRGAS, e o mapa está em SAD 69.
+
+00:03:18.800 --> 00:03:23.060
+A correção é transformar tudo para o SIRGAS 2000, o sistema oficial.
+
+00:03:23.060 --> 00:03:27.084
+As outras alternativas confundem conceitos, e a E ainda erra o fuso:
+
+00:03:27.084 --> 00:03:30.219
+São Paulo fica nos fusos 22 e 23.
+
+00:03:31.169 --> 00:03:33.813
+Resumindo. Vetor é ponto, linha e polígono;
+
+00:03:33.813 --> 00:03:35.351
+raster é grade de pixels.
+
+00:03:35.801 --> 00:03:42.030
+O SIRGAS 2000 é o sistema oficial, e o WGS 84 do GPS coincide na prática.
+
+00:03:42.480 --> 00:03:47.429
+SAD 69 e Córrego Alegre são antigos e exigem transformação.
+
+00:03:47.879 --> 00:03:50.165
+Coordenadas geográficas são em graus;
+
+00:03:50.165 --> 00:03:54.429
+UTM é em metros, com São Paulo nos fusos 22 e 23.
+
+00:03:54.879 --> 00:03:58.655
+A bacia se delimita a partir do modelo digital de elevação.
+
+00:03:59.105 --> 00:04:04.700
+E o banco geoespacial centraliza as camadas e responde consultas espaciais em SQL.
+
+00:04:04.700 --> 00:04:05.791
+Na próxima aula:
+
+00:04:05.791 --> 00:04:07.224
+sensoriamento remoto.
+
+00:04:07.224 --> 00:04:07.702
+Até lá!
+
