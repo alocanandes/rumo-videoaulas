@@ -26,5 +26,6 @@ Página com todas as aulas (abre no iPhone): https://alocanandes.github.io/rumo-
 | 18 · Lei 12.608 (Defesa Civil) | aula18-lei-12608.mp4 |
 | 19 · Ecossistemas e SbN | aula19-ecossistemas.mp4 |
 | 20 · Ciclo e balanço hídrico | aula20-ciclo-hidrologico.mp4 |
+| 21 · Vazões de referência | aula21-vazoes-referencia.mp4 |
 
 Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
