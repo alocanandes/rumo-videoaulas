@@ -33,5 +33,6 @@ Página com todas as aulas (abre no iPhone): https://alocanandes.github.io/rumo-
 | 25 · SIG e cartografia | aula25-sig-cartografia.mp4 |
 | 26 · Sensoriamento remoto | aula26-sensoriamento-remoto.mp4 |
 | 27 · Erosão e assoreamento | aula27-erosao-assoreamento.mp4 |
+| 28 · Riscos e clima | aula28-riscos-clima.mp4 |
 
 Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
