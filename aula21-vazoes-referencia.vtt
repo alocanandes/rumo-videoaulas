@@ -1,0 +1,242 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:03.480
+Olá! Nesta aula vamos estudar as vazões de referência,
+
+00:00:03.480 --> 00:00:05.921
+a regionalização e os eventos extremos.
+
+00:00:05.921 --> 00:00:08.399
+É o item 5 ponto 2 da sua ênfase.
+
+00:00:08.849 --> 00:00:12.603
+É o assunto que liga a hidrologia ao dia a dia da SP-ÁGUAS:
+
+00:00:12.603 --> 00:00:16.358
+toda outorga em rio paulista começa por uma vazão de referência.
+
+00:00:17.308 --> 00:00:21.980
+São 3 vazões de referência, e a banca cobra a definição exata de cada uma.
+
+00:00:22.430 --> 00:00:26.373
+A Q 7 e 10 é a menor média de vazões em 7 dias consecutivos,
+
+00:00:26.373 --> 00:00:28.607
+com período de retorno de 10 anos.
+
+00:00:28.607 --> 00:00:32.182
+É a vazão de referência usada pelo DAEE, hoje SP-ÁGUAS,
+
+00:00:32.182 --> 00:00:34.846
+nas outorgas em rios de domínio paulista.
+
+00:00:35.296 --> 00:00:42.196
+A Q 95 é a vazão igualada ou superada em 95% do tempo, lida na curva de permanência.
+
+00:00:42.196 --> 00:00:44.515
+É a referência da ANA nos rios da União.
+
+00:00:44.515 --> 00:00:48.864
+Em São Paulo, alguns comitês já a adotam, como o do Pontal do Paranapanema.
+
+00:00:49.314 --> 00:00:55.309
+A vazão média de longo termo é o limite teórico do que se pode regularizar com reservatórios.
+
+00:00:55.759 --> 00:01:00.204
+Em regra, a Q 7 e 10 é menor que a Q 95, que é menor que a média.
+
+00:01:00.204 --> 00:01:07.077
+No Estado de São Paulo, segundo o Progestão, os valores são cerca de 894,
+
+00:01:07.077 --> 00:01:10.372
+264.121 metros cúbicos por segundo.
+
+00:01:11.322 --> 00:01:13.029
+2 conceitos práticos.
+
+00:01:13.479 --> 00:01:21.397
+A curva de permanência ordena as vazões da maior para a menor e mostra a porcentagem do tempo em que cada valor foi igualado ou superado.
+
+00:01:21.397 --> 00:01:24.864
+A Q 95 fica à direita, na parte baixa da curva:
+
+00:01:24.864 --> 00:01:27.985
+é uma vazão de estiagem, garantida quase o tempo todo.
+
+00:01:28.435 --> 00:01:31.675
+E a outorga não distribui toda a vazão de referência.
+
+00:01:31.675 --> 00:01:36.665
+Ela reserva só uma parte para os usos, e o restante fica como vazão remanescente,
+
+00:01:36.665 --> 00:01:39.806
+para garantir os usos de jusante e os ecossistemas.
+
+00:01:40.256 --> 00:01:41.418
+Pegadinha clássica:
+
+00:01:41.418 --> 00:01:45.639
+dizer que a Q 95 é superada em 5% do tempo.
+
+00:01:45.639 --> 00:01:46.495
+É o contrário:
+
+00:01:46.495 --> 00:01:48.085
+95%.
+
+00:01:49.035 --> 00:01:50.891
+Agora, regionalização.
+
+00:01:51.341 --> 00:01:55.644
+O problema: a maioria dos pontos de captação não tem posto fluviométrico.
+
+00:01:55.644 --> 00:01:59.299
+Como estimar a vazão de referência no local pedido na outorga?
+
+00:01:59.749 --> 00:02:05.014
+A solução é transferir informações de postos da mesma região hidrologicamente homogênea,
+
+00:02:05.014 --> 00:02:09.321
+por equações que usam a área da bacia, a chuva e outras características.
+
+00:02:09.321 --> 00:02:11.937
+A forma mais simples usa a vazão específica:
+
+00:02:11.937 --> 00:02:16.218
+vazão dividida pela área, em litros por segundo por quilômetro quadrado.
+
+00:02:16.668 --> 00:02:24.180
+Exemplo: um posto com Q 7 e 10 de 500 litros por segundo em 100 quilômetros quadrados tem vazão específica de 5.
+
+00:02:24.180 --> 00:02:31.452
+Uma captação com 30 quilômetros quadrados de bacia teria Q 7 e 10 de cerca de 150 litros por segundo.
+
+00:02:32.402 --> 00:02:34.919
+Tempo de retorno e eventos extremos.
+
+00:02:35.369 --> 00:02:41.236
+O tempo de retorno é o inverso da probabilidade anual de o evento ser igualado ou superado.
+
+00:02:41.686 --> 00:02:45.484
+A cheia de 100 anos tem um por cento de chance em qualquer ano.
+
+00:02:45.484 --> 00:02:48.197
+Não significa que ela só vem a cada 100 anos:
+
+00:02:48.197 --> 00:02:50.006
+pode ocorrer em anos seguidos.
+
+00:02:50.456 --> 00:02:54.381
+A probabilidade de ocorrer ao menos uma vez em n anos é um menos,
+
+00:02:54.381 --> 00:02:56.374
+um menos um sobre T, elevado a n.
+
+00:02:56.374 --> 00:03:01.933
+Para a cheia de 100 anos num período de 30 anos, isso dá cerca de 26%.
+
+00:03:02.383 --> 00:03:07.306
+E o uso: vazões máximas servem para dimensionar obras e mapear inundações;
+
+00:03:07.306 --> 00:03:12.495
+vazões mínimas servem para outorga e para medir a disponibilidade na estiagem.
+
+00:03:13.445 --> 00:03:15.963
+Por fim, a qualidade das séries e o clima.
+
+00:03:16.413 --> 00:03:18.773
+As séries históricas têm falhas e erros.
+
+00:03:18.773 --> 00:03:25.855
+O método da dupla massa verifica a consistência de um posto comparando seus totais acumulados com os de postos vizinhos.
+
+00:03:25.855 --> 00:03:30.813
+Se a reta muda de inclinação, houve problema, como troca de local ou de equipamento.
+
+00:03:31.263 --> 00:03:35.261
+E toda a estatística hidrológica supõe estacionariedade, ou seja,
+
+00:03:35.261 --> 00:03:37.352
+que o passado representa o futuro.
+
+00:03:37.352 --> 00:03:41.311
+Mudanças climáticas e de uso do solo podem quebrar essa hipótese.
+
+00:03:41.311 --> 00:03:48.009
+Com extremos mais intensos, é preciso revisar periodicamente as vazões de referência e trabalhar com cenários.
+
+00:03:48.959 --> 00:03:50.020
+Hora de praticar.
+
+00:03:50.020 --> 00:03:55.633
+Um usuário pede outorga de captação num afluente paulista que não tem posto fluviométrico.
+
+00:03:55.633 --> 00:03:57.941
+O que o técnico deve fazer, em regra?
+
+00:03:58.391 --> 00:04:01.079
+Pause o vídeo, ou pense por alguns segundos.
+
+00:04:06.529 --> 00:04:07.628
+Resposta: letra C.
+
+00:04:07.628 --> 00:04:12.644
+Estima-se a Q 7 e 10 no ponto por regionalização e outorga-se só uma parte dela,
+
+00:04:12.644 --> 00:04:14.526
+mantendo a vazão remanescente.
+
+00:04:14.526 --> 00:04:18.372
+A A erra porque a falta de posto se resolve com regionalização.
+
+00:04:18.372 --> 00:04:21.790
+A B erra porque a média é a menos conservadora das 3.
+
+00:04:21.790 --> 00:04:23.011
+A D erra 2 vezes:
+
+00:04:23.011 --> 00:04:29.482
+a Q 95 é superada em 95% do tempo, e nunca se outorga a vazão integral.
+
+00:04:29.482 --> 00:04:32.229
+E a E confunde tempo de retorno com garantia.
+
+00:04:33.179 --> 00:04:38.303
+Resumindo. A Q 7 e 10 é a menor média de 7 dias com retorno de 10 anos,
+
+00:04:38.303 --> 00:04:39.963
+referência da SP-ÁGUAS.
+
+00:04:40.413 --> 00:04:45.768
+A Q 95 é superada em 95% do tempo, referência da ANA.
+
+00:04:46.218 --> 00:04:51.141
+A ordem é Q 7 e 10, Q 95 e média, e a outorga reserva só uma parte,
+
+00:04:51.141 --> 00:04:52.831
+com vazão remanescente.
+
+00:04:53.281 --> 00:04:58.444
+Regionalização usa a região homogênea, e a forma mais simples é a vazão específica.
+
+00:04:58.894 --> 00:05:01.817
+Tempo de retorno é o inverso da probabilidade,
+
+00:05:01.817 --> 00:05:04.867
+e a cheia de 100 anos pode vir em anos seguidos.
+
+00:05:05.317 --> 00:05:07.225
+E a dupla massa checa a série,
+
+00:05:07.225 --> 00:05:11.169
+enquanto clima e uso do solo podem quebrar a estacionariedade.
+
+00:05:11.169 --> 00:05:12.176
+Na próxima aula:
+
+00:05:12.176 --> 00:05:14.818
+os cálculos de hidrologia que a FGV cobra.
+
+00:05:14.818 --> 00:05:15.259
+Até lá!
+
