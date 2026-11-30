@@ -1,0 +1,221 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:04.295
+Olá! Nesta aula vamos estudar sensoriamento remoto e uso da terra,
+
+00:00:04.295 --> 00:00:06.265
+o item 3 ponto 2 da sua ênfase.
+
+00:00:06.715 --> 00:00:10.341
+É a ferramenta que permite enxergar a bacia inteira de cima:
+
+00:00:10.341 --> 00:00:15.718
+achar captações sem outorga, acompanhar a mata ciliar e medir o que mudou no uso do solo.
+
+00:00:16.668 --> 00:00:22.193
+Toda imagem de satélite tem 4 resoluções, e a banca pergunta a definição de cada uma.
+
+00:00:22.643 --> 00:00:25.184
+A espacial é o tamanho do pixel no terreno:
+
+00:00:25.184 --> 00:00:29.557
+30 metros no Landsat, 10 metros nas melhores bandas do Sentinel 2.
+
+00:00:29.557 --> 00:00:31.625
+Quanto menor o pixel, mais detalhe.
+
+00:00:32.075 --> 00:00:36.598
+A espectral é quantas faixas do espectro o sensor registra, e quão estreitas:
+
+00:00:36.598 --> 00:00:40.181
+visível, infravermelho próximo, infravermelho médio e termal.
+
+00:00:40.631 --> 00:00:44.819
+A radiométrica é quantos níveis de intensidade o sensor distingue.
+
+00:00:44.819 --> 00:00:47.927
+8 bits são 256 níveis.
+
+00:00:48.377 --> 00:00:51.717
+E a temporal é o intervalo de revisita ao mesmo ponto:
+
+00:00:51.717 --> 00:00:58.025
+16 dias no Landsat, cerca de 5 dias no Sentinel 2, com os 2 satélites da constelação.
+
+00:00:58.025 --> 00:01:01.860
+Cuidado: alta resolução temporal não quer dizer pixel pequeno.
+
+00:01:02.810 --> 00:01:08.549
+O segredo do sensoriamento remoto é que cada alvo responde de um jeito a cada faixa do espectro.
+
+00:01:08.999 --> 00:01:13.300
+A água absorve o infravermelho próximo, então aparece escura nessa banda.
+
+00:01:13.300 --> 00:01:16.246
+É assim que se mapeiam espelhos d'água e represas.
+
+00:01:16.246 --> 00:01:21.006
+Já a vegetação sadia reflete muito o infravermelho próximo e absorve o vermelho,
+
+00:01:21.006 --> 00:01:22.375
+por causa da clorofila.
+
+00:01:22.825 --> 00:01:26.682
+Daí vem o NDVI, o índice de vegetação por diferença normalizada:
+
+00:01:26.682 --> 00:01:30.660
+infravermelho próximo menos vermelho, dividido pela soma dos 2.
+
+00:01:30.660 --> 00:01:32.227
+Vai de menos um a mais um.
+
+00:01:32.227 --> 00:01:34.939
+Perto de mais um, vegetação densa e vigorosa.
+
+00:01:34.939 --> 00:01:37.531
+Perto de 0, solo exposto ou área urbana.
+
+00:01:37.531 --> 00:01:39.038
+Negativo, em regra, água.
+
+00:01:39.488 --> 00:01:48.291
+Exemplo: reflectância de 0,5 no infravermelho e 0,0 e 8 no vermelho dão NDVI de cerca de 0,72.
+
+00:01:48.291 --> 00:01:49.429
+Vegetação vigorosa.
+
+00:01:50.379 --> 00:01:52.001
+2 tipos de sensor.
+
+00:01:52.451 --> 00:01:53.600
+O óptico é passivo:
+
+00:01:53.600 --> 00:01:56.262
+mede a luz do sol refletida pela superfície.
+
+00:01:56.262 --> 00:02:00.919
+É o caso do Landsat, do Sentinel 2 e do CBERS, o satélite sino-brasileiro.
+
+00:02:00.919 --> 00:02:04.186
+Depende de dia claro, porque a nuvem bloqueia a visão.
+
+00:02:04.186 --> 00:02:06.424
+É ótimo para vegetação e uso do solo.
+
+00:02:06.874 --> 00:02:09.563
+O radar de abertura sintética, o SAR, é ativo:
+
+00:02:09.563 --> 00:02:12.720
+emite o próprio pulso de micro-ondas e mede o retorno.
+
+00:02:12.720 --> 00:02:14.824
+Funciona à noite e atravessa nuvens.
+
+00:02:14.824 --> 00:02:19.021
+Por isso é a ferramenta para mapear inundações justamente quando chove,
+
+00:02:19.021 --> 00:02:20.144
+como o Sentinel um.
+
+00:02:20.144 --> 00:02:23.301
+Pegadinha: dizer que o sensor óptico atravessa nuvens.
+
+00:02:24.251 --> 00:02:27.003
+E como isso entra no trabalho da SP-ÁGUAS?
+
+00:02:27.453 --> 00:02:28.853
+Achar usos sem outorga:
+
+00:02:28.853 --> 00:02:32.470
+barramentos, espelhos d'água e pivôs centrais de irrigação,
+
+00:02:32.470 --> 00:02:37.437
+que aparecem como círculos verdes na imagem, cruzando com o cadastro de outorgas.
+
+00:02:37.887 --> 00:02:44.223
+Acompanhar a supressão de mata ciliar em APP e a ocupação irregular em áreas de proteção de mananciais.
+
+00:02:44.673 --> 00:02:49.259
+Medir mudanças de uso do solo, comparando imagens de datas diferentes.
+
+00:02:49.709 --> 00:02:54.616
+Delimitar áreas inundadas e cicatrizes de deslizamento depois de um desastre.
+
+00:02:55.066 --> 00:02:59.367
+E produzir mapas temáticos, classificando a imagem em classes de uso:
+
+00:02:59.367 --> 00:03:02.172
+floresta, pasto, cultura, área urbana e água.
+
+00:03:02.172 --> 00:03:06.223
+Esses mapas alimentam o plano de bacia e os modelos hidrológicos.
+
+00:03:07.173 --> 00:03:08.200
+Hora de praticar.
+
+00:03:08.200 --> 00:03:11.612
+Durante uma cheia, o céu fica encoberto por vários dias,
+
+00:03:11.612 --> 00:03:15.086
+e a equipe precisa delimitar a área inundada numa várzea.
+
+00:03:15.086 --> 00:03:16.837
+Qual o produto mais adequado?
+
+00:03:17.287 --> 00:03:19.975
+Pause o vídeo, ou pense por alguns segundos.
+
+00:03:25.425 --> 00:03:26.525
+Resposta: letra C.
+
+00:03:26.525 --> 00:03:29.366
+O radar SAR é sensor ativo e atravessa nuvens,
+
+00:03:29.366 --> 00:03:32.268
+então mapeia a inundação mesmo com céu fechado.
+
+00:03:32.268 --> 00:03:36.728
+A A e a B usam sensores ópticos, bloqueados pela nuvem, e a B ainda erra:
+
+00:03:36.728 --> 00:03:38.684
+no NDVI, água dá valor negativo.
+
+00:03:38.684 --> 00:03:42.044
+A D e a E não resolvem o problema da data e das nuvens.
+
+00:03:42.994 --> 00:03:47.901
+Resumindo. As 4 resoluções são espacial, espectral, radiométrica e temporal.
+
+00:03:48.351 --> 00:03:52.148
+A água absorve o infravermelho próximo, e a vegetação o reflete.
+
+00:03:52.598 --> 00:03:55.210
+O NDVI perto de mais um indica vegetação;
+
+00:03:55.210 --> 00:03:56.485
+perto de 0, solo;
+
+00:03:56.485 --> 00:03:57.441
+negativo, água.
+
+00:03:57.891 --> 00:04:01.213
+O sensor óptico é passivo e não vê através de nuvens;
+
+00:04:01.213 --> 00:04:02.968
+o radar é ativo e atravessa.
+
+00:04:03.418 --> 00:04:04.579
+E na fiscalização:
+
+00:04:04.579 --> 00:04:08.964
+usos sem outorga, APP, mudanças de uso, desastres e mapas temáticos.
+
+00:04:08.964 --> 00:04:09.996
+Na próxima aula:
+
+00:04:09.996 --> 00:04:11.415
+erosão e assoreamento.
+
+00:04:11.415 --> 00:04:11.866
+Até lá!
+
