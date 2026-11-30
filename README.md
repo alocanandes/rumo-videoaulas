@@ -30,5 +30,6 @@ Página com todas as aulas (abre no iPhone): https://alocanandes.github.io/rumo-
 | 22 · Cálculos de hidrologia | aula22-calculos-hidrologia.mp4 |
 | 23 · Parâmetros de qualidade | aula23-parametros-qualidade.mp4 |
 | 24 · Poluição e enquadramento | aula24-poluicao-enquadramento.mp4 |
+| 25 · SIG e cartografia | aula25-sig-cartografia.mp4 |
 
 Narração com voz sintética. O texto oficial das leis está no Planalto e na Alesp.
