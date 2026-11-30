@@ -1,0 +1,230 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:02.459
+Olá! Esta aula é de calculadora na mão.
+
+00:00:02.459 --> 00:00:08.399
+Só na prova de Pesquisador em Hidrologia do Serviço Geológico do Brasil, de 2025,
+
+00:00:08.399 --> 00:00:10.745
+a FGV pôs 7 questões de cálculo.
+
+00:00:11.195 --> 00:00:12.609
+As fórmulas são curtas.
+
+00:00:12.609 --> 00:00:14.576
+O erro costuma estar na unidade.
+
+00:00:14.576 --> 00:00:17.403
+Então vamos resolver cada tipo com um exemplo.
+
+00:00:18.353 --> 00:00:21.916
+Primeiro, a chuva média na bacia, pelos polígonos de Thiessen.
+
+00:00:22.366 --> 00:00:25.054
+Cada posto pesa pela sua área de influência:
+
+00:00:25.054 --> 00:00:28.169
+soma de chuva vezes área, dividida pela área total.
+
+00:00:28.169 --> 00:00:32.811
+A média aritmética simples só serve quando os postos estão bem distribuídos.
+
+00:00:32.811 --> 00:00:36.659
+E as isoietas são linhas de igual chuva, traçadas sobre o mapa.
+
+00:00:37.109 --> 00:00:44.107
+Exemplo: 3 postos com 30, 70 milímetros, e áreas de 40, 35 e 25%.
+
+00:00:44.107 --> 00:00:46.402
+0,4 vezes 30 dá 12.
+
+00:00:46.402 --> 00:00:49.984
+0,35 vezes 50 dá 17 e meio.
+
+00:00:49.984 --> 00:00:52.671
+0,25 vezes 20 dá 5.
+
+00:00:52.671 --> 00:00:55.358
+Total: 34,5 milímetros.
+
+00:00:55.358 --> 00:00:58.101
+A média simples daria 33,3.
+
+00:00:59.051 --> 00:01:01.697
+Segundo, a evaporação pelo tanque classe A.
+
+00:01:02.147 --> 00:01:06.131
+O tanque é pequeno e esquenta mais que um lago, então evapora mais.
+
+00:01:06.131 --> 00:01:12.493
+Por isso se multiplica a leitura do tanque por um coeficiente, entre 0,6 e 0,8.
+
+00:01:12.943 --> 00:01:18.632
+Exemplo: o tanque marcou 6 milímetros por dia e o coeficiente é 0,75.
+
+00:01:18.632 --> 00:01:21.892
+O lago evapora 4,5 milímetros por dia.
+
+00:01:21.892 --> 00:01:27.581
+Em 30 dias, 135 milímetros, ou 0,135 metro.
+
+00:01:27.581 --> 00:01:32.527
+Sobre 2 quilômetros quadrados, que são 2 milhões de metros quadrados,
+
+00:01:32.527 --> 00:01:35.107
+a perda é de 270.000 metros cúbicos.
+
+00:01:35.107 --> 00:01:36.292
+Atenção à conversão:
+
+00:01:36.292 --> 00:01:39.967
+milímetro para metro, quilômetro quadrado para metro quadrado.
+
+00:01:40.917 --> 00:01:42.495
+Terceiro, o escoamento.
+
+00:01:42.945 --> 00:01:48.053
+O coeficiente de escoamento é o volume escoado dividido pelo volume precipitado.
+
+00:01:48.053 --> 00:01:51.820
+Fica sempre entre 0 e 1, e a urbanização faz ele subir.
+
+00:01:52.270 --> 00:01:58.418
+Exemplo: 40 milímetros sobre 50 quilômetros quadrados dão 2 milhões de metros cúbicos.
+
+00:01:58.418 --> 00:02:02.275
+Se escoaram 400.000, o coeficiente é 0,2.
+
+00:02:02.725 --> 00:02:06.679
+A precipitação efetiva é justamente a parte da chuva que escoa:
+
+00:02:06.679 --> 00:02:11.387
+a chuva menos interceptação, infiltração e o que fica retido em depressões.
+
+00:02:11.837 --> 00:02:14.432
+E o método racional, para pequenas bacias:
+
+00:02:14.432 --> 00:02:18.634
+vazão de pico igual a C, vezes a intensidade da chuva, vezes a área.
+
+00:02:18.634 --> 00:02:23.207
+A intensidade é a de uma chuva com duração igual ao tempo de concentração.
+
+00:02:23.657 --> 00:02:28.540
+Com a intensidade em milímetros por hora e a área em quilômetros quadrados,
+
+00:02:28.540 --> 00:02:31.861
+divida por 3,6 para ter metros cúbicos por segundo.
+
+00:02:31.861 --> 00:02:40.937
+Por exemplo: C de 0,5, 50 milímetros por hora e 2 quilômetros quadrados dão cerca de 13,9 metros cúbicos por segundo.
+
+00:02:41.887 --> 00:02:45.322
+Quarto, as vazões máximas pela distribuição de Gumbel.
+
+00:02:45.772 --> 00:02:50.126
+A vazão para um tempo de retorno é a média mais K vezes o desvio-padrão.
+
+00:02:50.126 --> 00:02:52.545
+O fator K cresce com o tempo de retorno:
+
+00:02:52.545 --> 00:02:58.955
+cerca de um vírgula 87 para 20 anos e 3,14 para 100 anos, numa série longa.
+
+00:02:58.955 --> 00:03:00.407
+A prova costuma dar o K.
+
+00:03:00.857 --> 00:03:06.129
+Exemplo: média das cheias anuais de 300 metros cúbicos por segundo e desvio de 100.
+
+00:03:06.129 --> 00:03:12.409
+A cheia de 100 anos é 300 mais 314, 614 metros cúbicos por segundo.
+
+00:03:12.409 --> 00:03:15.726
+A de 20 anos, cerca de 487.
+
+00:03:16.676 --> 00:03:20.708
+Quinto, a regularização pelo método de Rippl, o diagrama de massas.
+
+00:03:21.158 --> 00:03:27.686
+O volume útil que o reservatório precisa ter é a maior soma de déficits seguidos entre a demanda e a afluência.
+
+00:03:28.136 --> 00:03:33.680
+Exemplo: demanda de 10 hectômetros cúbicos por mês e afluências de 15, 12, 6, 4,
+
+00:03:33.680 --> 00:03:34.165
+5 e 13.
+
+00:03:34.165 --> 00:03:38.933
+Os saldos são mais 5, mais 2, menos 4, menos 6, menos 5 e mais 3.
+
+00:03:38.933 --> 00:03:42.495
+A maior sequência de déficits soma 4, mais 6, mais 5:
+
+00:03:42.495 --> 00:03:44.797
+15 hectômetros cúbicos de volume útil.
+
+00:03:45.747 --> 00:03:46.730
+Hora de praticar.
+
+00:03:46.730 --> 00:03:52.496
+Sobre uma bacia de 25 quilômetros quadrados caiu uma chuva de 60 milímetros,
+
+00:03:52.496 --> 00:03:56.213
+e o volume escoado foi de 450.000 metros cúbicos.
+
+00:03:56.213 --> 00:03:58.121
+Qual o coeficiente de escoamento?
+
+00:03:58.571 --> 00:04:01.259
+Pause o vídeo, ou pense por alguns segundos.
+
+00:04:06.709 --> 00:04:07.739
+Resposta: letra B.
+
+00:04:07.739 --> 00:04:13.461
+O volume precipitado é 0,0 e 6 metro vezes 25 milhões de metros quadrados:
+
+00:04:13.461 --> 00:04:15.865
+um milhão e 500.000 metros cúbicos.
+
+00:04:15.865 --> 00:04:20.443
+450.000 dividido por um milhão e meio dá 0,3.
+
+00:04:20.443 --> 00:04:21.816
+E a letra E cai sozinha:
+
+00:04:21.816 --> 00:04:23.647
+o coeficiente nunca passa de um.
+
+00:04:24.597 --> 00:04:28.885
+Resumindo. Thiessen pondera a chuva pela área de influência de cada posto.
+
+00:04:29.335 --> 00:04:32.718
+A evaporação do lago é o coeficiente vezes a do tanque,
+
+00:04:32.718 --> 00:04:35.117
+e cuidado com as conversões de unidade.
+
+00:04:35.567 --> 00:04:40.900
+O coeficiente de escoamento é o escoado sobre o precipitado, sempre entre 0 e 1.
+
+00:04:41.350 --> 00:04:47.558
+O método racional é C vezes i vezes A, dividido por 3,6 nas unidades práticas.
+
+00:04:48.008 --> 00:04:51.016
+Gumbel é a média mais K vezes o desvio-padrão.
+
+00:04:51.466 --> 00:04:55.386
+E Rippl dá o volume útil pela maior soma de déficits seguidos.
+
+00:04:55.386 --> 00:04:56.397
+Na próxima aula:
+
+00:04:56.397 --> 00:04:59.685
+parâmetros de qualidade da água, IQA e eutrofização.
+
+00:04:59.685 --> 00:05:00.127
+Até lá!
+
